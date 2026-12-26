@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+stickers.db
+stickers.db-journal
+stickers.db-wal
+stickers.db-shm
+.u2net/
+*.log

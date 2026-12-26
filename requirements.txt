@@ -1,0 +1,9 @@
+# ВАЖНО: aiogram 3.28.0 — последняя версия, которая стабильно импортируется
+# на Python 3.11.3 (в 3.29+ есть несовместимость с typing из 3.11.3).
+aiogram==3.28.0
+pydantic==2.14.4
+python-dotenv==1.2.2
+Pillow>=10.0.0
+rembg==2.0.91
+onnxruntime>=1.17.0
+imageio-ffmpeg==0.8.2
